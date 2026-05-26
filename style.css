@@ -1,0 +1,117 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #020617;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: rgb(3, 1, 16);
+    height: 80px;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.5);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.logo h1 {
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(101, 10, 146);
+}
+
+/* MENU */
+nav {
+    display: flex;
+    gap: 60px;
+}
+
+nav a {
+    color: rgb(80, 131, 206);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #6fdcff;
+}
+
+main {
+    flex: 1;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+/* SETOR GRAVITACIONAL */
+.setor1 {
+    width: 100%;
+    max-width: 1400px;
+    height: 500px;
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 0px;
+    background:
+        rgba(255,255,255,0.02);
+    box-shadow:
+        0px 0px 12px #6fdcff,
+        0px 0px 30px rgba(111,220,255,0.4);
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer {
+    height: 80px;
+    background: rgb(3, 1, 16);
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    box-shadow:
+        0px -4px 20px rgba(0,0,0,0.5);
+}
+
+.logo-footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-footer img {
+    width: 50px;
+}
+
+.logo-footer h2 {
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 20px;
+    color: rgb(80, 131, 206);
+}
